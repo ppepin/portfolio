@@ -8,7 +8,7 @@
 
     <script>
       (function() {
-        const messages = {{ site.Data.welcome.messages | jsonify | safeJS }};
+        const messages = {{ hugo.Data.welcome.messages | jsonify | safeJS }};
         if (messages && messages.length > 0) {
           const randomIndex = Math.floor(Math.random() * messages.length);
           document.getElementById('welcome-message').innerHTML = '<p>' + messages[randomIndex] + '</p>';
