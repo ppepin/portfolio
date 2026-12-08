@@ -43,6 +43,7 @@ skills:
     items:
       - "Perl"
       - "Bash"
+      - "PowerShell"
       - "Python"
       - "JavaScript"
   - title: "Systems & Delivery"
